@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="UTF-8">
+<meta name="ad.size" content="width=300,height=600">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge">
+<meta name="viewport" content="width=300,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Cellectar Biosciences, Inc. — Investor Relations</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,200;0,300;0,400;0,500;1,200;1,300&amp;family=Roboto+Flex:wght@400;500;700&amp;family=Roboto+Serif:ital,opsz,wght@1,8..144,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--
+  Cellectar Biosciences, Inc. — IR display banner, 300x600 — Concept D: Corporate site / brand-native.
+  Promotes: https://media-console-group.github.io/cellectarbiosciences-ir-concept/
+  Styled from the company's own CORPORATE website (https://www.cellectar.com/), not the IR
+  landing page that Concepts A-C are built from: its white header + logo
+  lockup, heading/body fonts, palette, accent underline bars, button style
+  and footer strip. "Homepage in miniature": each slide is one module of the
+  corporate homepage, alternating photo and light grounds. Cellectar's build uses: 1 hero circle -> 2 Lead Candidate stats -> 3 Our Science split -> 4 News Room.
+  Module classes (m-hero / m-stats / m-split / m-band) and the shared parts
+  (d-stat, d-list, d-arrows) live in style.css; every colour is a :root token
+  filled from brand.json "corp". Re-module a slide if the site has no such
+  module. Photos are the site's own photography, cropped into assets/;
+  assets/logo.svg is the site's own logo file. Every claim comes from the
+  project fact sheet (.tmp/facts.md).
+-->
+
+<div id="banner" aria-label="Cellectar Biosciences, Inc. investor relations advertisement">
+
+  <div id="slides">
+
+    <!-- Slide 1 — Overview -->
+    <section class="slide m-hero" data-index="0">
+      <!-- Module: homepage hero (header.page-banner): the hero video's poster in the big circle, light Roboto
+           tagline with an italic second half, "Advancing Cancer Care" sub-head. Facts: homepage; deck (designations). -->
+      <img class="hero-circle" src="assets/slide-1.jpg" alt="Company image: cells under a microscope, from the cellectar.com homepage">
+      <div class="hero-copy">
+        <p class="h-over">Cellectar Biosciences, Inc.</p>
+        <h2>Delivering the Next Generation <i>of Targeted Cancer Therapies</i></h2>
+        <h3>Advancing Cancer Care <i>With Precision and Purpose</i></h3>
+        <p class="hero-desc">Our Phospholipid Drug Conjugate (PDC) platform is designed to deliver a broad array of targeted oncology therapeutics.</p>
+        <div class="d-stats">
+          <div class="d-stat">
+            <p class="d-value">Breakthrough</p>
+            <p class="d-label">FDA Breakthrough Therapy and Fast Track, r/r WM</p>
+          </div>
+          <div class="d-stat">
+            <p class="d-value">PRIME</p>
+            <p class="d-label">EU EMA designation, r/r WM</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 2 — Clinical data -->
+    <section class="slide m-stats" data-index="1">
+      <!-- Module: homepage "Lead Candidate: Iopofosine I 131" (molecule render in a grey rounded box, light heading,
+           italic second line). Facts: Oct 2026 corporate deck p.13-14 (n=55 evaluable, data cut Dec 2025). -->
+      <img class="lead-photo" src="assets/slide-2.jpg" alt="Company image: molecular model of the phospholipid drug conjugate">
+      <div class="stats-head">
+        <h2>Lead Candidate: <i>Iopofosine I&nbsp;131</i></h2>
+        <p>The pivotal Phase&nbsp;2b CLOVER-WaM trial in relapsed or refractory Waldenstr&ouml;m macroglobulinemia met its primary endpoint.</p>
+      </div>
+      <div class="d-stats">
+        <div class="d-stat">
+          <p class="d-value">61.8%</p>
+          <p class="d-label">Major response rate</p>
+        </div>
+        <div class="d-stat">
+          <p class="d-value">83.6%</p>
+          <p class="d-label">Overall response rate</p>
+        </div>
+        <div class="d-stat">
+          <p class="d-value">17.8 mo</p>
+          <p class="d-label">Median duration of response</p>
+        </div>
+      </div>
+      <p class="stats-note">n=55 evaluable; data cut Dec 2025; company-reported. Primary endpoint: 20% major response rate.</p>
+    </section>
+
+    <!-- Slide 3 — Platform -->
+    <section class="slide m-split" data-index="2">
+      <!-- Module: homepage "Our Science" image + text (tumor render with rounded corners, light heading, body copy).
+           Facts: homepage Our Science text; IR page / deck pipeline; Dec 2, 2026 release (CLR 125, SABCS). -->
+      <figure class="split-fig">
+        <img class="split-photo" src="assets/slide-3.jpg" alt="Company image: rendering of a tumor cell cluster">
+      </figure>
+      <div class="split-card">
+        <h2>Our Science</h2>
+        <p class="split-desc">Our tumor-targeting technology targets lipid rafts in cancer cell membranes to deliver radioisotopes, small-molecule cytotoxins and biologics.</p>
+        <ul class="d-arrows">
+          <li>Beta: iopofosine I&nbsp;131 in WM</li>
+          <li>Auger: CLR&nbsp;125, Phase 1b in TNBC</li>
+          <li>Alpha: CLR&nbsp;225, Phase 1 ready</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Slide 4 — News and milestones -->
+    <section class="slide m-news" data-index="3">
+      <!-- Module: homepage "News Room" (light Roboto heading, Roboto Serif italic dates, line-art icons) over the
+           pale circle of the "Have Questions?" section. Facts: releases Dec 2, Nov 10, Nov 4, 2026. -->
+      <div class="news-circle" aria-hidden="true"></div>
+      <h2>News Room</h2>
+      <ul class="news-list">
+        <li><p class="n-date">Dec 2, 2026</p><p class="n-title">Initial first-in-human CLR&nbsp;125 dosimetry data in TNBC to be presented at SABCS</p></li>
+        <li><p class="n-date">Nov 10, 2026</p><p class="n-title">Phase&nbsp;3 first patient planned for 1Q&nbsp;2027; NDA seeking accelerated approval planned for 1H&nbsp;2027</p></li>
+        <li><p class="n-date">Nov 4, 2026</p><p class="n-title">Three iopofosine I&nbsp;131 posters at ASH, incl. 12-month CLOVER-WaM follow-up</p></li>
+      </ul>
+    </section>
+  </div>
+
+  <!-- Persistent chrome — the corporate site's header, never rotates -->
+  <header id="top-bar" class="reveal" data-delay="0">
+    <img id="logo" src="assets/logo.svg" alt="Cellectar Biosciences, Inc." width="108" height="28">
+    <span id="ticker">NASDAQ:&nbsp;CLRB</span>
+  </header>
+
+  <!-- Slider controls: round navy buttons, like the homepage slider's pause control -->
+  <button type="button" class="nav-arrow" id="arrow-prev" aria-label="Previous slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 6 8l4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button type="button" class="nav-arrow" id="arrow-next" aria-label="Next slide">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l4 5-4 5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <div id="bottom-fixed" class="reveal" data-delay="4">
+    <div id="dots" role="tablist" aria-label="Slide selector">
+      <button class="dot active" data-index="0" aria-label="Slide 1: Overview"></button>
+      <button class="dot" data-index="1" aria-label="Slide 2: Clinical data"></button>
+      <button class="dot" data-index="2" aria-label="Slide 3: Our science"></button>
+      <button class="dot" data-index="3" aria-label="Slide 4: News room"></button>
+    </div>
+
+    <!-- The corporate site's .btn: radius/gradient border from brand.json corp, arrow after the label -->
+    <a href="#" id="cta">
+      <span>INVESTORS</span>
+      <svg id="cta-arrow" viewBox="0 0 24 25" aria-hidden="true"><path d="M12 4.18066L10.585 5.59566L16.17 11.1807H4V13.1807H16.17L10.585 18.7657L12 20.1807L20 12.1807L12 4.18066Z"/></svg>
+    </a>
+
+    <!-- The corporate site's footer strip, carrying the required forward-looking-statements line -->
+    <p id="fls"><span>Iopofosine I&nbsp;131 and CLR&nbsp;125 are investigational and not approved. Phase 2b data are company-reported. Forward-looking statements, incl. trial timing and results and NDA plans. See SEC filings for risk factors.</span></p>
+  </div>
+
+  <!-- Standard HTML5-ad click-tag plumbing -->
+  <div id="click-tag-wrapper"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
